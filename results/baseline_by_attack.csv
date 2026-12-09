@@ -1,0 +1,15 @@
+method,attack,rows,scored_rows,coverage_rate,mean_ber,decode_failure_count,decode_failure_rate,execution_error_count,exact_match_rate
+Timbru,aac,10,10,1.0,0.1375,0,0.0,0,0.1
+Timbru,crop,10,10,1.0,0.20625,0,0.0,0,0.0
+Timbru,dac,10,10,1.0,0.21875,0,0.0,0,0.0
+Timbru,mp3,10,10,1.0,0.3375,0,0.0,0,0.0
+Timbru,noise,10,10,1.0,0.21875,0,0.0,0,0.0
+Timbru,none,10,10,1.0,0.0,0,0.0,0,1.0
+Timbru,resample,10,10,1.0,0.0,0,0.0,0,1.0
+WavMark,aac,10,10,1.0,0.0,0,0.0,0,1.0
+WavMark,crop,10,10,1.0,0.0,0,0.0,0,1.0
+WavMark,dac,10,10,1.0,0.5,10,1.0,0,0.0
+WavMark,mp3,10,10,1.0,0.0625,1,0.1,0,0.7
+WavMark,noise,10,10,1.0,0.5,10,1.0,0,0.0
+WavMark,none,10,10,1.0,0.0,0,0.0,0,1.0
+WavMark,resample,10,10,1.0,0.0,0,0.0,0,1.0

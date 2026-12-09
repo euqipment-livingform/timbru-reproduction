@@ -1,0 +1,141 @@
+sample_id,method,attack,ber,decode_ok,exact_match
+Angels In Amplifiers - I'm Alright,Timbru,none,0.0,True,True
+Angels In Amplifiers - I'm Alright,Timbru,noise,0.1875,True,False
+Angels In Amplifiers - I'm Alright,Timbru,crop,0.25,True,False
+Angels In Amplifiers - I'm Alright,Timbru,resample,0.0,True,True
+Angels In Amplifiers - I'm Alright,Timbru,mp3,0.4375,True,False
+Angels In Amplifiers - I'm Alright,Timbru,aac,0.0625,True,False
+Angels In Amplifiers - I'm Alright,Timbru,dac,0.0625,True,False
+Angels In Amplifiers - I'm Alright,WavMark,none,0.0,True,True
+Angels In Amplifiers - I'm Alright,WavMark,noise,0.5,False,False
+Angels In Amplifiers - I'm Alright,WavMark,crop,0.0,True,True
+Angels In Amplifiers - I'm Alright,WavMark,resample,0.0,True,True
+Angels In Amplifiers - I'm Alright,WavMark,mp3,0.5,False,False
+Angels In Amplifiers - I'm Alright,WavMark,aac,0.0,True,True
+Angels In Amplifiers - I'm Alright,WavMark,dac,0.5,False,False
+BKS - Too Much,Timbru,none,0.0,True,True
+BKS - Too Much,Timbru,noise,0.375,True,False
+BKS - Too Much,Timbru,crop,0.25,True,False
+BKS - Too Much,Timbru,resample,0.0,True,True
+BKS - Too Much,Timbru,mp3,0.4375,True,False
+BKS - Too Much,Timbru,aac,0.25,True,False
+BKS - Too Much,Timbru,dac,0.375,True,False
+BKS - Too Much,WavMark,none,0.0,True,True
+BKS - Too Much,WavMark,noise,0.5,False,False
+BKS - Too Much,WavMark,crop,0.0,True,True
+BKS - Too Much,WavMark,resample,0.0,True,True
+BKS - Too Much,WavMark,mp3,0.0625,True,False
+BKS - Too Much,WavMark,aac,0.0,True,True
+BKS - Too Much,WavMark,dac,0.5,False,False
+Ben Carrigan - We'll Talk About It All Tonight,Timbru,none,0.0,True,True
+Ben Carrigan - We'll Talk About It All Tonight,Timbru,noise,0.0625,True,False
+Ben Carrigan - We'll Talk About It All Tonight,Timbru,crop,0.1875,True,False
+Ben Carrigan - We'll Talk About It All Tonight,Timbru,resample,0.0,True,True
+Ben Carrigan - We'll Talk About It All Tonight,Timbru,mp3,0.3125,True,False
+Ben Carrigan - We'll Talk About It All Tonight,Timbru,aac,0.0,True,True
+Ben Carrigan - We'll Talk About It All Tonight,Timbru,dac,0.125,True,False
+Ben Carrigan - We'll Talk About It All Tonight,WavMark,none,0.0,True,True
+Ben Carrigan - We'll Talk About It All Tonight,WavMark,noise,0.5,False,False
+Ben Carrigan - We'll Talk About It All Tonight,WavMark,crop,0.0,True,True
+Ben Carrigan - We'll Talk About It All Tonight,WavMark,resample,0.0,True,True
+Ben Carrigan - We'll Talk About It All Tonight,WavMark,mp3,0.0625,True,False
+Ben Carrigan - We'll Talk About It All Tonight,WavMark,aac,0.0,True,True
+Ben Carrigan - We'll Talk About It All Tonight,WavMark,dac,0.5,False,False
+Buitraker - Revo X,Timbru,none,0.0,True,True
+Buitraker - Revo X,Timbru,noise,0.3125,True,False
+Buitraker - Revo X,Timbru,crop,0.25,True,False
+Buitraker - Revo X,Timbru,resample,0.0,True,True
+Buitraker - Revo X,Timbru,mp3,0.375,True,False
+Buitraker - Revo X,Timbru,aac,0.125,True,False
+Buitraker - Revo X,Timbru,dac,0.1875,True,False
+Buitraker - Revo X,WavMark,none,0.0,True,True
+Buitraker - Revo X,WavMark,noise,0.5,False,False
+Buitraker - Revo X,WavMark,crop,0.0,True,True
+Buitraker - Revo X,WavMark,resample,0.0,True,True
+Buitraker - Revo X,WavMark,mp3,0.0,True,True
+Buitraker - Revo X,WavMark,aac,0.0,True,True
+Buitraker - Revo X,WavMark,dac,0.5,False,False
+Georgia Wonder - Siren,Timbru,none,0.0,True,True
+Georgia Wonder - Siren,Timbru,noise,0.25,True,False
+Georgia Wonder - Siren,Timbru,crop,0.375,True,False
+Georgia Wonder - Siren,Timbru,resample,0.0,True,True
+Georgia Wonder - Siren,Timbru,mp3,0.375,True,False
+Georgia Wonder - Siren,Timbru,aac,0.25,True,False
+Georgia Wonder - Siren,Timbru,dac,0.4375,True,False
+Georgia Wonder - Siren,WavMark,none,0.0,True,True
+Georgia Wonder - Siren,WavMark,noise,0.5,False,False
+Georgia Wonder - Siren,WavMark,crop,0.0,True,True
+Georgia Wonder - Siren,WavMark,resample,0.0,True,True
+Georgia Wonder - Siren,WavMark,mp3,0.0,True,True
+Georgia Wonder - Siren,WavMark,aac,0.0,True,True
+Georgia Wonder - Siren,WavMark,dac,0.5,False,False
+Girls Under Glass - We Feel Alright,Timbru,none,0.0,True,True
+Girls Under Glass - We Feel Alright,Timbru,noise,0.125,True,False
+Girls Under Glass - We Feel Alright,Timbru,crop,0.25,True,False
+Girls Under Glass - We Feel Alright,Timbru,resample,0.0,True,True
+Girls Under Glass - We Feel Alright,Timbru,mp3,0.3125,True,False
+Girls Under Glass - We Feel Alright,Timbru,aac,0.125,True,False
+Girls Under Glass - We Feel Alright,Timbru,dac,0.0625,True,False
+Girls Under Glass - We Feel Alright,WavMark,none,0.0,True,True
+Girls Under Glass - We Feel Alright,WavMark,noise,0.5,False,False
+Girls Under Glass - We Feel Alright,WavMark,crop,0.0,True,True
+Girls Under Glass - We Feel Alright,WavMark,resample,0.0,True,True
+Girls Under Glass - We Feel Alright,WavMark,mp3,0.0,True,True
+Girls Under Glass - We Feel Alright,WavMark,aac,0.0,True,True
+Girls Under Glass - We Feel Alright,WavMark,dac,0.5,False,False
+PR - Happy Daze,Timbru,none,0.0,True,True
+PR - Happy Daze,Timbru,noise,0.1875,True,False
+PR - Happy Daze,Timbru,crop,0.125,True,False
+PR - Happy Daze,Timbru,resample,0.0,True,True
+PR - Happy Daze,Timbru,mp3,0.3125,True,False
+PR - Happy Daze,Timbru,aac,0.1875,True,False
+PR - Happy Daze,Timbru,dac,0.25,True,False
+PR - Happy Daze,WavMark,none,0.0,True,True
+PR - Happy Daze,WavMark,noise,0.5,False,False
+PR - Happy Daze,WavMark,crop,0.0,True,True
+PR - Happy Daze,WavMark,resample,0.0,True,True
+PR - Happy Daze,WavMark,mp3,0.0,True,True
+PR - Happy Daze,WavMark,aac,0.0,True,True
+PR - Happy Daze,WavMark,dac,0.5,False,False
+Side Effects Project - Sing With Me,Timbru,none,0.0,True,True
+Side Effects Project - Sing With Me,Timbru,noise,0.25,True,False
+Side Effects Project - Sing With Me,Timbru,crop,0.125,True,False
+Side Effects Project - Sing With Me,Timbru,resample,0.0,True,True
+Side Effects Project - Sing With Me,Timbru,mp3,0.3125,True,False
+Side Effects Project - Sing With Me,Timbru,aac,0.125,True,False
+Side Effects Project - Sing With Me,Timbru,dac,0.125,True,False
+Side Effects Project - Sing With Me,WavMark,none,0.0,True,True
+Side Effects Project - Sing With Me,WavMark,noise,0.5,False,False
+Side Effects Project - Sing With Me,WavMark,crop,0.0,True,True
+Side Effects Project - Sing With Me,WavMark,resample,0.0,True,True
+Side Effects Project - Sing With Me,WavMark,mp3,0.0,True,True
+Side Effects Project - Sing With Me,WavMark,aac,0.0,True,True
+Side Effects Project - Sing With Me,WavMark,dac,0.5,False,False
+Speak Softly - Broken Man,Timbru,none,0.0,True,True
+Speak Softly - Broken Man,Timbru,noise,0.25,True,False
+Speak Softly - Broken Man,Timbru,crop,0.1875,True,False
+Speak Softly - Broken Man,Timbru,resample,0.0,True,True
+Speak Softly - Broken Man,Timbru,mp3,0.375,True,False
+Speak Softly - Broken Man,Timbru,aac,0.0625,True,False
+Speak Softly - Broken Man,Timbru,dac,0.3125,True,False
+Speak Softly - Broken Man,WavMark,none,0.0,True,True
+Speak Softly - Broken Man,WavMark,noise,0.5,False,False
+Speak Softly - Broken Man,WavMark,crop,0.0,True,True
+Speak Softly - Broken Man,WavMark,resample,0.0,True,True
+Speak Softly - Broken Man,WavMark,mp3,0.0,True,True
+Speak Softly - Broken Man,WavMark,aac,0.0,True,True
+Speak Softly - Broken Man,WavMark,dac,0.5,False,False
+The Mountaineering Club - Mallory,Timbru,none,0.0,True,True
+The Mountaineering Club - Mallory,Timbru,noise,0.1875,True,False
+The Mountaineering Club - Mallory,Timbru,crop,0.0625,True,False
+The Mountaineering Club - Mallory,Timbru,resample,0.0,True,True
+The Mountaineering Club - Mallory,Timbru,mp3,0.125,True,False
+The Mountaineering Club - Mallory,Timbru,aac,0.1875,True,False
+The Mountaineering Club - Mallory,Timbru,dac,0.25,True,False
+The Mountaineering Club - Mallory,WavMark,none,0.0,True,True
+The Mountaineering Club - Mallory,WavMark,noise,0.5,False,False
+The Mountaineering Club - Mallory,WavMark,crop,0.0,True,True
+The Mountaineering Club - Mallory,WavMark,resample,0.0,True,True
+The Mountaineering Club - Mallory,WavMark,mp3,0.0,True,True
+The Mountaineering Club - Mallory,WavMark,aac,0.0,True,True
+The Mountaineering Club - Mallory,WavMark,dac,0.5,False,False

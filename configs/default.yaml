@@ -1,0 +1,55 @@
+project_root: .
+audio:
+  sample_rate: 44100
+  channels: 2
+  duration_seconds: 10
+  clap_sample_rate: 48000
+  clap_max_seconds: 10
+  save_subtype: PCM_16
+payload_bits: 16
+seed: 42
+device: cuda:0
+models:
+  vae_repo: stabilityai/stable-audio-open-1.0
+  vae_subfolder: vae
+  vae_local_path: models/stable-audio-open-1.0
+  clap_checkpoint: models/music_audioset_epoch_15_esc_90.14.pt
+  clap_architecture: HTSAT-base
+  wavmark_checkpoint: models/wavmark.pkl
+  dac_checkpoint: models/dac_44khz_8kbps.pth
+clap:
+  feature_mode: normalized
+  feature_scale: 1.0
+loss:
+  message_margin: 5.0
+  message_weight: 160.0
+  perceptual_weight: 1.0
+  adversarial_enabled: false
+optimization:
+  learning_rate: 0.001
+  max_steps: 3000
+  monitor_every: 100
+  patience_steps: 1000
+  checkpoint_every: 500
+  residual_init: zeros
+  attack_probabilities: [0.25, 0.25, 0.25, 0.25]
+  noise_std_range: [0.0, 0.02]
+  crop_keep_range: [0.7, 1.0]
+  resample_rates: [36000, 40000]
+  monitor_attacks:
+    - {name: none, seed: 100}
+    - {name: noise, seed: 101, std: 0.01}
+    - {name: crop, seed: 102, keep: 0.9}
+    - {name: resample, seed: 103, rate: 36000}
+evaluation:
+  noise_std: 0.05
+  crop_keep: 0.5
+  resample_rate: 32000
+  mp3_bitrate: 32000
+  aac_bitrate: 64000
+  ber_on_decode_failure: 0.5
+data:
+  musdb_root: data/MUSDB18-HQ
+  manifest_dir: data/manifests
+  dev_songs: 5
+  eval_songs: 10

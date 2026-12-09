@@ -1,0 +1,19 @@
+{
+  "python": "3.10.12",
+  "platform": "Linux-6.11.0-1025-oem-x86_64-with-glibc2.39",
+  "torch": "2.5.1+cu121",
+  "cuda_runtime": "12.1",
+  "gpu": "NVIDIA A800-SXM4-80GB",
+  "gpu_total_memory_bytes": 85167243264,
+  "package_versions": {
+    "torch": "2.5.1+cu121",
+    "torchaudio": "2.5.1+cu121",
+    "diffusers": "0.32.2",
+    "transformers": "4.44.2",
+    "laion-clap": "1.1.7",
+    "descript-audio-codec": "1.0.0",
+    "descript-audiotools": "0.7.2",
+    "wavmark": "0.0.3",
+    "soundfile": "0.14.0"
+  }
+}
