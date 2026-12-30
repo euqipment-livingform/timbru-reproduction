@@ -2,16 +2,18 @@
 
 本项目复现 2025 年 Luca A. Lanzendörfer、Kyle Fearne、Florian Grötschla 和 Roger Wattenhofer 的 Timbru 音乐水印方法。使用冻结的 Stable Audio Open VAE 和 LAION-CLAP，在单段音频的 VAE 隐空间优化残差，再用固定正交探针恢复 16 位水印。论文发表于 NeurIPS 2025 AI for Music Workshop。[发表页](https://openreview.net/forum?id=LR79dNF5Qv) · [arXiv v1](https://arxiv.org/abs/2510.01968v1)
 
-课程实现以 arXiv v1 的方法为依据，使用 Mel 感知损失和四种训练条件。MP3、AAC 和 DAC 转码纳入评估。默认每段音频长 10 秒，按四项固定监测的平均 BER 选检查点，平局时比较 Mel 损失。下面的命令分别复现 10 段基础对照和 5×5 探针对照。
+课程实现以 arXiv v1 的方法为依据，使用 Mel 感知损失和四种训练条件。MP3、AAC 和 DAC 转码纳入评估。默认每段音频长 10 秒，按四项固定监测的平均 BER 选检查点，平局时比较 Mel 损失。下文提供 10 段基础对照、5×5 探针实验和 10×10 扩展的复现步骤。
+
+[模型下载与校验](#weights) · [100 组实验数据](results/timbru_10x10_metrics.csv) · [七项平均 BER 热力图](figures/timbru_10x10_selected_checkpoint_ber.png) · [首次监测零误码步数](figures/timbru_10x10_first_zero_ber_step.png)
 
 ## 1. 克隆及创建运行环境
 
 准备 Git、Conda 和 Bash。首次使用 Conda 可安装 Miniforge，完成后重新打开终端。参考设备为 Linux x86-64、NVIDIA A800 80GB 与兼容 CUDA 12.1 的驱动。预留约 10 GB 磁盘空间给依赖、权重、音频和输出。[Miniforge](https://github.com/conda-forge/miniforge) · [参考运行环境](results/reference_environment.json)
 
-从 GitHub 仓库的 **Code → HTTPS** 复制地址。把下方占位文字替换为该地址。
+在终端执行以下命令。
 
 ```bash
-git clone '<GitHub HTTPS 克隆地址>' Timbru
+git clone https://github.com/euqipment-livingform/timbru-reproduction.git Timbru
 cd Timbru
 
 conda create -y -n timbru-release --override-channels -c conda-forge \
@@ -28,7 +30,29 @@ ffmpeg -hide_banner -encoders | awk '$2=="libmp3lame" || $2=="aac" {print}'
 
 最后一条应列出 MP3 的 `libmp3lame` 与 `aac`。环境安装通常需要十几到几十分钟，取决于下载速度。[PyTorch 版本说明](https://pytorch.org/get-started/previous-versions/)
 
+<a id="weights"></a>
+
 ## 2. 准备模型
+
+以下两种方式任选一种。获取和使用模型须遵守各上游许可，包括 [Stable Audio Open 访问及许可条件](https://huggingface.co/stabilityai/stable-audio-open-1.0)。
+
+### 方式 A　课程验收离线包
+
+[百度网盘下载 Timbru_model_assets_20261229.tar.gz](https://pan.baidu.com/s/1azn0n2WRtOjlvVgUWxoNeA)（约 3.1 GiB）。提取码见提交给助教的邮件。将压缩包放在仓库根目录，在该目录运行以下 Linux 命令。解压会写入同名模型文件，已有完整模型的用户可以只运行最后一条校验命令。
+
+```bash
+(
+set -e
+archive=Timbru_model_assets_20261229.tar.gz
+echo "05f4e1d084e12432fcdb5113f914e9664c92de6b1ff29cb643cf69ac66dd15b0  $archive" | sha256sum -c -
+tar --exclude='._*' -xzf "$archive"
+sha256sum -c manifests/model-files.sha256
+)
+```
+
+确认 16 个文件均校验通过后，直接进入第 3 节。离线包只包含模型及配套文件，音频数据另行准备。
+
+### 方式 B　从上游下载
 
 先在 Hugging Face 登录，并在 Stable Audio Open 页面完成访问授权。创建一个只读 Token，在 `huggingface-cli login` 提示时输入。以下命令按确定的提交下载约 3.8 GB 文件，最后核对 16 项 SHA-256。联网电脑可完成下载，再把生成的 `models/`、`roberta-base/`、`bert-base-uncased/` 和 `facebook/` 复制到离线运行电脑的仓库根目录。[Stable Audio Open 授权页](https://huggingface.co/stabilityai/stable-audio-open-1.0)
 
@@ -113,7 +137,9 @@ cat outputs/eval-01/status.json outputs/eval-01/summary/by_method.csv
 
 参考平均 BER 为 Timbru **15.98%**、WavMark **15.18%**。七项包括原音频、加噪、裁剪、重采样、MP3、AAC、DAC。WavMark 无法返回消息时，按实验协议记 0.5 BER。逐项和逐样本数据见 [按处理汇总](results/baseline_by_attack.csv) 和 [逐样本记录](results/baseline_trials.csv)。
 
-### 5×5 探针初始化实验
+### 探针初始化实验（5×5 与 10×10）
+
+[完整结果](results/timbru_10x10_metrics.csv)覆盖 10 段音乐和种子 42–51，每组执行 3,000 步。七项平均 BER 取自四项监测选出的检查点。首次四项监测同时零误码的步数为空，表示预算内未观测到达标。100 组中 52 组达标，达标组和未达标组的七项平均 BER 分别为 12.91% 和 17.43%。该比较限于同一条目标消息及所选片段。
 
 五首开发曲目共用目标 ID `1010001110110001`，种子为 42–46。每组优化 3000 步。运行下面的 Bash 块会逐首执行，在 A800 上约需 5–6 小时。每首完成后产生 `comparison.csv` 与 `curves.csv`，分别包含 5 行结果与 155 行监测记录。全部成功时共 25 组。
 
